@@ -1,6 +1,6 @@
 uid: CLM-0003
 type: claim
-status: proposed
+status: ratified
 title: Every claim on a slide derives from a source, with its address and when it
   was checked
 text: A slide's figures and statements rest on claim items, and each claim on a source
@@ -14,3 +14,16 @@ links:
 attrs:
   role: guidance
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:33Z'
+  fingerprint: sha256:172aabda23202ca470ad85a643bca1d0b89428f12e686485c3fe9020108aef03
+  content:
+    type: claim
+    text: A slide's figures and statements rest on claim items, and each claim on
+      a source item that records its address, publisher and the date it was checked.
+    normative: true
+    derived: false
+    attrs:
+      product: ''
+      role: guidance

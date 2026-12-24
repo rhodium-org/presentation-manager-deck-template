@@ -1,6 +1,6 @@
 uid: AUD-0001
 type: interest
-status: proposed
+status: ratified
 title: How do I get a deck of my own?
 text: What to fork, what to change, and how presentation-manager finds and builds
   the deck.
@@ -10,3 +10,14 @@ links:
   type: derives_from
 attrs:
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:32Z'
+  fingerprint: sha256:3cfe7a8d5a2724146ce35da1383abd14a17966eb69b043abe0dd3e29e44311cf
+  content:
+    type: interest
+    text: What to fork, what to change, and how presentation-manager finds and builds
+      the deck.
+    normative: true
+    derived: false
+    attrs: {}

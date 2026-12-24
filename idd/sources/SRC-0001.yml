@@ -1,6 +1,6 @@
 uid: SRC-0001
 type: source
-status: proposed
+status: ratified
 title: The presentation format standard (README)
 text: 'The public standard a deck graph is written in: the kinds of item it holds,
   their attributes and their links.'
@@ -11,3 +11,18 @@ attrs:
   checked: '2026-10-31'
   found_via: web
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:19Z'
+  fingerprint: sha256:244be9a745b4415c8852a0298aeeb83da4428b6cae96fe1957e5095a7c299454
+  content:
+    type: source
+    text: 'The public standard a deck graph is written in: the kinds of item it holds,
+      their attributes and their links.'
+    normative: true
+    derived: false
+    attrs:
+      official_for: ''
+      published: ''
+      publisher: rhodium-org
+      url: https://github.com/rhodium-org/throughline-presentation-standard

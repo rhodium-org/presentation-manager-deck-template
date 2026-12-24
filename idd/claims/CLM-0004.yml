@@ -1,6 +1,6 @@
 uid: CLM-0004
 type: claim
-status: proposed
+status: ratified
 title: A signed item that changes shows what moved before it is signed again
 text: When a ratified item's text changes, throughline marks its signature stale
   and shows the difference to the person asked to sign it again.
@@ -13,3 +13,16 @@ links:
 attrs:
   role: guidance
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:33Z'
+  fingerprint: sha256:a03427da23284b56f5004c7e46cf6ac32f5185547dd881eca8af53a972d77bcd
+  content:
+    type: claim
+    text: When a ratified item's text changes, throughline marks its signature stale
+      and shows the difference to the person asked to sign it again.
+    normative: true
+    derived: false
+    attrs:
+      product: ''
+      role: guidance

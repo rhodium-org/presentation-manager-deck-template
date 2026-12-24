@@ -1,6 +1,6 @@
 uid: SRC-0003
 type: source
-status: proposed
+status: ratified
 title: This deck's own graph
 text: 'The idd folder of this repository: the items this deck is made from.'
 normative: true
@@ -10,3 +10,17 @@ attrs:
   checked: '2026-10-31'
   found_via: web
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:31Z'
+  fingerprint: sha256:4b61bbc186ec08c1fc1d9099f2914431b4ad71769e7738521acbfe32f97a7e3b
+  content:
+    type: source
+    text: 'The idd folder of this repository: the items this deck is made from.'
+    normative: true
+    derived: false
+    attrs:
+      official_for: ''
+      published: ''
+      publisher: rhodium-org
+      url: https://github.com/rhodium-org/presentation-manager-deck-template/tree/main/idd

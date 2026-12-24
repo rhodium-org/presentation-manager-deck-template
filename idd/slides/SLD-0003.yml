@@ -1,6 +1,6 @@
 uid: SLD-0003
 type: slide
-status: proposed
+status: ratified
 title: Change it with tl
 text: |-
   eyebrow: The one rule
@@ -24,3 +24,24 @@ attrs:
   order: 3
   layout: definition
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:35Z'
+  fingerprint: sha256:69b1629110b534465440e30371b0b299b8531974dd6db38a8c7f11755f9b1900
+  content:
+    type: slide
+    text: |-
+      eyebrow: The one rule
+      term: tl
+      lead: Every item is changed through tl, never by editing its file.
+      body: tl gives each item a permanent identifier, keeps its links, and checks the whole graph each time.
+      label: The commands you will use
+      listlead: From the idd folder:
+      bar: Run tl check before you push.
+      - tl new SLD to add a slide
+      - tl amend SLD-0003 to change one
+      - tl check to see the graph is sound
+      notes: There is one rule. Change items with tl, never by editing the yml files. tl gives every item an identifier that never changes, keeps the links between items, and checks the whole graph. You will use three commands most: tl new to add an item, tl amend to change one, and tl check before you push. If tl check is clean, presentation-manager can build the deck.
+    normative: true
+    derived: false
+    attrs: {}

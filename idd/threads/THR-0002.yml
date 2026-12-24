@@ -1,6 +1,6 @@
 uid: THR-0002
 type: thread
-status: proposed
+status: ratified
 title: Keep it true
 text: Why each slide rests on a claim, and each claim on a source.
 normative: true
@@ -15,3 +15,13 @@ attrs:
   order: 2
   notes: Then, why a deck kept as a graph stays true as it changes.
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:36Z'
+  fingerprint: sha256:998659fd231edd1c2562a93404c9a9d57c86948a16e6568a83d344b92310cc31
+  content:
+    type: thread
+    text: Why each slide rests on a claim, and each claim on a source.
+    normative: true
+    derived: false
+    attrs: {}

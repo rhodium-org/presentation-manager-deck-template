@@ -1,6 +1,6 @@
 uid: CLM-0005
 type: claim
-status: proposed
+status: ratified
 title: This deck is six slides resting on five claims and three sources
 text: The graph of this deck holds one series, one edition, two threads, six slides,
   five claims and three sources.
@@ -13,3 +13,16 @@ links:
 attrs:
   role: guidance
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:33Z'
+  fingerprint: sha256:e95824aeb93d19e7b4082dc479d8c8d41f5b8f68109ed9a589aaff59fbb23902
+  content:
+    type: claim
+    text: The graph of this deck holds one series, one edition, two threads, six
+      slides, five claims and three sources.
+    normative: true
+    derived: false
+    attrs:
+      product: ''
+      role: guidance

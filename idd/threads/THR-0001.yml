@@ -1,6 +1,6 @@
 uid: THR-0001
 type: thread
-status: proposed
+status: ratified
 title: Make it yours
 text: Three steps from a fork to a deck in your tenant.
 normative: true
@@ -15,3 +15,13 @@ attrs:
   order: 1
   notes: First, how to get from this repository to a deck of your own.
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:36Z'
+  fingerprint: sha256:8a220d4ce9ddbbd8c486c3f7c515a0b6187f765b430583c07348349251ddc362
+  content:
+    type: thread
+    text: Three steps from a fork to a deck in your tenant.
+    normative: true
+    derived: false
+    attrs: {}

@@ -1,6 +1,6 @@
 uid: SLD-0004
 type: slide
-status: proposed
+status: ratified
 title: A deck kept as a graph
 text: |-
   eyebrow: Why do it this way
@@ -23,3 +23,21 @@ attrs:
   order: 4
   layout: compare
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:35Z'
+  fingerprint: sha256:4b11e168e735296703562b1f2ed7a8e8a5913b75115bfdeb4f13fc026f3feeb7
+  content:
+    type: slide
+    text: |-
+      eyebrow: Why do it this way
+      left: In a slide file
+      right: In a graph
+      - L | A figure is typed onto a slide, and where it came from is in someone's memory.
+      - L | A change is a new file, and nobody can see what moved.
+      - R | A figure rests on a claim, and the claim on a source with its address and date.
+      - R | A change is a reviewed commit, and a signed item shows exactly what moved.
+      notes: Why keep a deck this way? In a slide file, a number is typed onto a slide and where it came from lives in someone's head. Change the deck, and you get a new file with no record of what moved. In a graph, every figure rests on a claim, and every claim on a source with its address and the date it was checked. And a change is a commit you can review, with every signed item showing exactly what moved since it was signed.
+    normative: true
+    derived: false
+    attrs: {}

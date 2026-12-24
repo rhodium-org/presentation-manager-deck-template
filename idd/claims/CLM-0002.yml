@@ -1,6 +1,6 @@
 uid: CLM-0002
 type: claim
-status: proposed
+status: ratified
 title: Items are written and checked with tl, and signed with tl-ratify
 text: throughline's tl creates and changes items and checks the graph is sound; tl-ratify
   shows each item before a person signs it.
@@ -13,3 +13,16 @@ links:
 attrs:
   role: guidance
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:33Z'
+  fingerprint: sha256:812ff97d952025ba118ac841bab6e9c900bf7647998c68bd30588d3e483ffe90
+  content:
+    type: claim
+    text: throughline's tl creates and changes items and checks the graph is sound;
+      tl-ratify shows each item before a person signs it.
+    normative: true
+    derived: false
+    attrs:
+      product: ''
+      role: guidance

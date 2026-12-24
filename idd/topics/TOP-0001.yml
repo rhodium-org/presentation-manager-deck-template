@@ -1,9 +1,20 @@
 uid: TOP-0001
 type: topic
-status: proposed
+status: ratified
 title: Decks kept as throughline graphs
 text: A deck's words, its sources and the claims they support held as small, signed
   items with permanent identifiers.
 normative: true
 attrs:
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:32Z'
+  fingerprint: sha256:dda338c29282e13e2e37ef1dd5162cefb7d2d6b7d4099fa3afe22a7952d353d7
+  content:
+    type: topic
+    text: A deck's words, its sources and the claims they support held as small,
+      signed items with permanent identifiers.
+    normative: true
+    derived: false
+    attrs: {}

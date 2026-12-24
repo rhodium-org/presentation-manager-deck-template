@@ -1,6 +1,6 @@
 uid: SLD-0006
 type: slide
-status: proposed
+status: ratified
 title: Your turn
 text: |-
   accent: Now make it yours.
@@ -16,3 +16,16 @@ attrs:
   order: 6
   layout: takeaway
   origin: hybrid
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-11-01T19:27:35Z'
+  fingerprint: sha256:05bd212b37293e26340941b316f8736391a401b02f89183dc0b46d454b21b202
+  content:
+    type: slide
+    text: |-
+      accent: Now make it yours.
+      body: Change the series and this edition to your subject, replace these slides with yours, and give every claim its source.
+      notes: That is all there is to it. Change the series and the edition to your own subject, replace these six slides with yours, and make sure every claim has its source. Then push, and watch your deck appear.
+    normative: true
+    derived: false
+    attrs: {}
